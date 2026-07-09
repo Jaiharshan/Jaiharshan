@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=JAI%20HARSHAN%20H&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=IT%20%26%20Cybersecurity%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=16" width="100%"/>
 
 <a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=23&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&multiline=true&repeat=true&width=680&height=80&lines=Building+Secure%2C+Scalable+Digital+Solutions;Cybersecurity+%7C+Full+Stack+%7C+AI%2FML;Penetration+Tester+%7C+React.js+Developer;Turning+Vulnerabilities+into+Fortresses" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=23&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&repeat=true&width=680&height=60&lines=Building+Secure%2C+Scalable+Digital+Solutions;Cybersecurity+%7C+Full+Stack+%7C+AI%2FML;Penetration+Tester+%7C+React.js+Developer;Turning+Vulnerabilities+into+Fortresses" alt="Typing SVG" />
 </a>
 
 <br/>
@@ -11,7 +11,7 @@
 ![B.Tech](https://img.shields.io/badge/B.Tech-AI%20%26%20Data%20Science-6D28D9?style=flat-square&labelColor=1A1A2E)
 ![University](https://img.shields.io/badge/Panimalar%20Engineering%20College-2023--2027-4C1D95?style=flat-square&labelColor=1A1A2E)
 ![CGPA](https://img.shields.io/badge/CGPA-7.0%2F10-5B21B6?style=flat-square&labelColor=1A1A2E)
-![Location](https://img.shields.io/badge/📍-Chennai%2C%20Tamil%20Nadu%2C%20India-7C3AED?style=flat-square&labelColor=1A1A2E)
+![Location](https://img.shields.io/badge/%F0%9F%93%8D-Chennai%2C%20Tamil%20Nadu%2C%20India-7C3AED?style=flat-square&labelColor=1A1A2E)
 
 <br/>
 
@@ -53,7 +53,7 @@ I approach every build with a **product engineering mindset** — writing code t
 
 **Languages**
 
-<img src="https://skillicons.dev/icons?i=python,java,js,html,css&theme=dark" />
+<img src="https://skillicons.dev/icons?i=py,java,js,html,css&theme=dark" />
 
 **Frontend**
 
@@ -65,8 +65,9 @@ I approach every build with a **product engineering mindset** — writing code t
 
 **Cloud, DevOps & Security Tooling**
 
-<img src="https://skillicons.dev/icons?i=oracle,git,github,vscode&theme=dark" />
+<img src="https://skillicons.dev/icons?i=git,github,vscode&theme=dark" />
 
+![Oracle Cloud Infrastructure](https://img.shields.io/badge/Oracle%20Cloud%20Infrastructure-4C1D95?style=flat-square&labelColor=1A1A2E&logo=oracle&logoColor=white)
 ![Penetration Testing](https://img.shields.io/badge/Penetration%20Testing-4C1D95?style=flat-square&labelColor=1A1A2E)
 ![OSINT](https://img.shields.io/badge/OSINT-5B21B6?style=flat-square&labelColor=1A1A2E)
 ![Vulnerability Assessment](https://img.shields.io/badge/Vulnerability%20Assessment-6D28D9?style=flat-square&labelColor=1A1A2E)
@@ -236,7 +237,7 @@ Developed responsive, user-friendly web applications and gained hands-on experie
 
 **ServiceNow**
 
-![ServiceNow](https://img.shields.io/badge/ServiceNow-Welcome%20to%20ServiceNow%20(Micro--Certification)-5B21B6?style=flat-square&labelColor=1A1A2E&logo=servicenow&logoColor=white)
+![ServiceNow](https://img.shields.io/badge/ServiceNow-Welcome%20to%20ServiceNow%20(Micro--Certification)-5B21B6?style=flat-square&labelColor=1A1A2E)
 
 **Career Essentials**
 
@@ -265,10 +266,10 @@ Developed responsive, user-friendly web applications and gained hands-on experie
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Jaiharshan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&ring_color=6D28D9" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaiharshan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Jaiharshan&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&ring_color=6D28D9&cache_seconds=86400" width="49%"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaiharshan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&cache_seconds=86400" width="49%"/>
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Jaiharshan&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="100%"/>
+<img src="https://streak-stats.demolab.com/?user=Jaiharshan&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="100%"/>
 
 </div>
 
