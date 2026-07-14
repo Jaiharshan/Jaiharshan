@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=JAI%20HARSHAN%20H&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=IT%20%26%20Cybersecurity%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=16" width="100%"/>
+<img src="?type=waving&color=0:0F0C29,50:302B63,100:24243E&height=220&section=header&text=JAI%20HARSHAN%20H&fontSize=42&fontColor=FFFFFF&animation=fadeIn&fontAlignY=36&desc=IT%20%26%20Cybersecurity%20Engineer%20%7C%20Full%20Stack%20Developer%20%7C%20AI%2FML%20Enthusiast&descAlignY=58&descSize=16" width="100%"/>
 
 <a href="https://git.io/typing-svg">
   <img src="https://readme-typing-svg.demolab.com/?font=Fira+Code&weight=600&size=23&duration=3000&pause=800&color=A78BFA&center=true&vCenter=true&repeat=true&width=680&height=60&lines=Building+Secure%2C+Scalable+Digital+Solutions;Cybersecurity+%7C+Full+Stack+%7C+AI%2FML;Penetration+Tester+%7C+React.js+Developer;Turning+Vulnerabilities+into+Fortresses" alt="Typing SVG" />
@@ -270,46 +270,6 @@ Developed responsive, user-friendly web applications and gained hands-on experie
 <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Jaiharshan&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9&cache_seconds=86400" width="49%"/>
 
 <img src="https://streak-stats.demolab.com/?user=Jaiharshan&theme=tokyonight&hide_border=true&background=0D1117&ring=8B5CF6&fire=A78BFA&currStreakLabel=A78BFA" width="100%"/>
-
-</div>
-
-<br/>
-
----
-
-## 🏅 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Jaiharshan&theme=algolia&no-frame=true&no-bg=true&margin-w=15&column=7)](https://github.com/Jaiharshan)
-
-</div>
-
-<br/>
-
----
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Jaiharshan&theme=tokyo-night&hide_border=true&bg_color=0D1117&color=A78BFA&line=8B5CF6&point=C9D1D9" width="100%"/>
-
-</div>
-
-<br/>
-
----
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Jaiharshan/Jaiharshan/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Jaiharshan/Jaiharshan/output/github-contribution-grid-snake.svg">
-  <img alt="contribution snake animation" src="https://raw.githubusercontent.com/Jaiharshan/Jaiharshan/output/github-contribution-grid-snake.svg" width="100%"/>
-</picture>
 
 </div>
 
