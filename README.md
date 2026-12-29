@@ -1,6 +1,6 @@
 <img src="assets/header.svg" alt="Jai Harshan. Security engineering and applied machine learning. Final-year B.Tech, Chennai, India." width="100%">
 
-<p align="center"><a href="https://jaiharshan.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/jai-harshan-ba53b8291"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:jaiharshanwork@gmail.com"><b>Email</b></a></p>
+<p align="center"><a href="https://jaiharshan.github.io"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://www.linkedin.com/in/jai-harshan/"><b>LinkedIn</b></a> &nbsp;·&nbsp; <a href="mailto:jaiharshanwork@gmail.com"><b>Email</b></a></p>
 
 <p align="center">
 <a href="https://github.com/Jaiharshan/adless"><img src="assets/adless.svg" alt="Adless: Blocks ads, trackers and scam sites for every device at home" width="49%"></a>
